@@ -9,7 +9,7 @@ fi
 
 
 # Define other constants and variables
-year=2025
+year=2026
 token=$(cat AoC_token.txt)
 dir="day$(printf "%02d\n" "${day}")"
 

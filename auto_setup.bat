@@ -11,7 +11,7 @@ if "%day%"=="" (
 )
 
 REM Define other constants and variables
-set "year=2025"
+set "year=2026"
 
 REM Read session token
 set /p token=<AoC_token.txt
